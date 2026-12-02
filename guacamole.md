@@ -4,4 +4,4 @@
 * Lemon
 * Salt
 ## Instructions
-eat it
+* peel avocado
